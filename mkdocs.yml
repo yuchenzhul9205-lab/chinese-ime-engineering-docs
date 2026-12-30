@@ -1,0 +1,24 @@
+site_name: Chinese IME Engineering Handbook (中文输入法工程手册)
+site_description: 跨 Windows 11、macOS 与 Linux (RIME / Fcitx5) 的中文输入法词库编码规范、双拼键位映射、粤语模糊音配置与系统级排障工程文档。
+site_url: https://chinese-ime-engineering-docs.readthedocs.io/en/latest/
+repo_url: https://github.com/yuchenzhul9205-lab/chinese-ime-engineering-docs
+repo_name: yuchenzhul9205-lab/chinese-ime-engineering-docs
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: indigo
+nav:
+  - 概览与架构基线: index.md
+  - .scel 转 RIME 与 Fcitx5 词库管线: scel-rime-fcitx5.md
+  - 五大双拼键位与 U/V 高效输入: shuangpin-uv-mode.md
+  - 粤语与港式普通话模糊音调校: cantonese-fuzzy-pinyin.md
+  - Win11 / macOS / Linux 故障排障: cross-os-troubleshooting.md
+  - 纯净零打扰与隐私隔离基线: clean-privacy-setup.md
