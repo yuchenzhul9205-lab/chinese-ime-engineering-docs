@@ -19,7 +19,8 @@
 - **Win11 / macOS 快捷键冲突诊断台**：[zh-ime-hotkey-doctor.netlify.app](https://zh-ime-hotkey-doctor.netlify.app/)
 - **五大双拼 26 键位交互实验室**：[miclli-zh-shuangpin-lab.static.hf.space](https://miclli-zh-shuangpin-lab.static.hf.space/)
 - **港澳台跨平台路径与排障资源库**：[Google Sites 资源库](https://sites.google.com/view/zh-ime-resources-hub) · [Weebly 排障手册](https://hk-ime-fix-guide.weebly.com/) · [PIXNET 四大输入法深度横评](https://imeworkflow2026.pixnet.net/blog/posts/976304412773465473)
-- **日本开发者双语笔记与书签流**：[Ameba ブログ（.scel 转 RIME/Fcitx5 实录）](https://ameblo.jp/wewwf000/entry-12988848660.html) · [はてなブックマーク公开书签](https://b.hatena.ne.jp/mayiming/) · [Lnk.Bio 资源聚合页](https://lnk.bio/zhimekit)
+- **日本开发者双语笔记与书签流**：[Qiita 日语工程实战（Go / Node.js 解析 .scel）](https://qiita.com/yuchenzhul9205/items/aab06b347f4774fe337b) · [Ameba ブログ（.scel 转 RIME/Fcitx5 实录）](https://ameblo.jp/wewwf000/entry-12988848660.html) · [はてなブックマーク公开书签](https://b.hatena.ne.jp/mayiming/) · [Lnk.Bio 资源聚合页](https://lnk.bio/zhimekit)
+- **英文深度工程专栏**：[Chinese IME Engineering Lab (Substack)](https://ming618735.substack.com/p/why-chinese-input-still-breaks-in)
 
 ## 3. 核心官方规范与重点实操落地页
 
