@@ -18,8 +18,10 @@
 | [粤语与港式模糊音](./cantonese-fuzzy-pinyin.md) | 广府话母语者 4 组高性价比模糊音开关、粤语口语词库与降重码策略 | 香港 / 粤语区 |
 | [跨系统排障手册](./cross-os-troubleshooting.md) | `ctfmon.exe` TSF 急救、macOS Secure Input 解锁、Wayland Fcitx5 变量 | Win11 / macOS / Linux |
 | [纯净与隐私基线](./clean-privacy-setup.md) | 数字签名核验、去弹窗静默收口、iOS 物理断网沙盒与短语备份 | 全平台 |
+| [开源包与生态索引](./ecosystem-packages-bridges.md) | Go `pkg.go.dev` 模块、Node.js CLI、在线工作台与港台日双语专栏总览 | Go / Node / Python / Web |
 
 ## 3. 配套图文知识库与工具入口
 
-- 日常桌面与移动端图文使用说明、多端安装核对与故障索引可查阅 [搜狗输入法知识库首页](https://hz-sogou.com/)。
-- 关于细胞词库在客户端内的导入、清理与导出界面操作，可对照 [细胞词库导入导出与管理指南](https://hz-sogou.com/gu/ciku-guanli)。
+- 日常桌面与移动端图文使用说明与总览可查阅 [搜狗输入法知识库首页](https://hz-sogou.com/)，双拼入门可对照 [双拼键位映射指南](https://hz-sogou.com/gu/shuangpin)。
+- 细胞词库客户端管理与系统排障可分别参考 [细胞词库导入导出与管理指南](https://hz-sogou.com/gu/ciku-guanli) 与 [打不出中文排障专题](https://hz-sogou.com/fix/zhongwen)。
+- Go 与 Node.js 开发者可直接引入 [pkg.go.dev/github.com/yuchenzhul9205-lab/scelparser](https://pkg.go.dev/github.com/yuchenzhul9205-lab/scelparser) 或访问 [Python Flask 在线 `.scel` 解析台](https://zhimekit410.pythonanywhere.com/)。
